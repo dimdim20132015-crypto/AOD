@@ -46,8 +46,8 @@ jobs:
           TWEAK_NAME = AODOriginal
           AODOriginal_FILES = Tweak.x
           AODOriginal_CFLAGS = -fobjc-arc -I. -Wno-error -Wno-deprecated-declarations
-          AODOriginal_FRAMEWORKS = UIKit Foundation CoreGraphics QuartzCore CoreText
-          AODOriginal_LDFLAGS = -F$SDK_PATH/System/Library/PrivateFrameworks -weak_framework BackBoardServices -weak_framework SpringBoardServices
+          AODOriginal_FRAMEWORKS = UIKit Foundation CoreGraphics QuartzCore CoreText CoreMotion AudioToolbox MediaPlayer AVFoundation
+          AODOriginal_LDFLAGS = -F$SDK_PATH/System/Library/PrivateFrameworks -weak_framework BackBoardServices -weak_framework SpringBoardServices -weak_framework SpringBoardUI -weak_framework SpringBoardFoundation
           include \$(THEOS_MAKE_PATH)/tweak.mk
           EOF
 

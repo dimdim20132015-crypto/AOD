@@ -37,11 +37,6 @@ jobs:
           export THEOS="$HOME/theos"
           export PATH="/opt/homebrew/bin:/usr/local/bin:$THEOS/bin:$PATH"
           SDK_PATH="$HOME/theos/sdks/iPhoneOS16.5.sdk"
-          
-          if [ -d "layout/Library" ] && [ ! -d "layout/var/jb/Library" ]; then
-            mkdir -p layout/var/jb
-            mv layout/Library layout/var/jb/
-          fi
 
           cat <<EOF > Makefile
           THEOS_PACKAGE_SCHEME = rootless
